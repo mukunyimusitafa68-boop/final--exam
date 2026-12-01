@@ -1,0 +1,247 @@
+
+/* GENERAL PAGE STYLING */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+
+/* HEADER */
+
+.main-header {
+    background: linear-gradient(135deg, #102b46, #176b87);
+    color: white;
+    padding: 45px 15px;
+}
+
+.main-header h1 {
+    font-size: 36px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.student-details {
+    font-size: 16px;
+    margin-top: 15px;
+}
+
+.separator {
+    margin: 0 10px;
+    color: #ffc107;
+}
+
+.header-subtitle {
+    color: #dce8f1;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+
+/* NAVIGATION */
+
+.navbar {
+    background-color: #102b46;
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+.nav-link {
+    margin-left: 15px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #ffc107 !important;
+}
+
+
+/* WELCOME SECTION */
+
+.welcome-section {
+    background-color: white;
+    padding: 55px 15px;
+}
+
+.welcome-section h2 {
+    color: #102b46;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.welcome-section p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+
+/* SECTION HEADINGS */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    color: #102b46;
+    font-weight: bold;
+}
+
+.section-heading p {
+    color: #666;
+}
+
+
+/* PROFILE */
+
+.profile-card,
+.information-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    height: 100%;
+}
+
+.student-photo {
+    width: 250px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 5px solid #176b87;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.student-photo:hover {
+    transform: scale(1.03);
+}
+
+.photo-instruction {
+    margin-top: 15px;
+    color: #666;
+    font-size: 14px;
+}
+
+.information-card h3 {
+    color: #176b87;
+    margin-bottom: 25px;
+}
+
+.information-card p {
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.information-card a {
+    color: #176b87;
+    text-decoration: none;
+}
+
+
+/* PROJECT SECTION */
+
+.projects-section {
+    background-color: #eaf0f5;
+}
+
+.project-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+.project-card h3 {
+    color: #102b46;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.project-card h5 {
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+.project-card p {
+    line-height: 1.7;
+    color: #666;
+}
+
+.project-number {
+    color: #176b87;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+
+/* GITHUB SECTION */
+
+.github-section {
+    background-color: white;
+}
+
+.github-section h2 {
+    color: #102b46;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.github-section p {
+    margin-bottom: 25px;
+}
+
+
+/* FOOTER */
+
+.footer {
+    background-color: #102b46;
+    color: white;
+    padding: 35px 15px;
+}
+
+.footer h5 {
+    font-weight: bold;
+}
+
+.copyright {
+    font-size: 13px;
+    color: #bdc9d5;
+    margin-top: 20px;
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 576px) {
+
+    .main-header h1 {
+        font-size: 25px;
+    }
+
+    .student-details {
+        font-size: 13px;
+    }
+
+    .separator {
+        display: block;
+        visibility: hidden;
+        height: 2px;
+    }
+
+    .student-photo {
+        width: 210px;
+        height: 240px;
+    }
+
+}
